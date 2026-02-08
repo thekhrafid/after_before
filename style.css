@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.main h1{
+    display: inline-block;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.main h1::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: rgb(0, 128, 68);
+    bottom: 0;
+    left: 0;
+}
+.main h1:hover::after{
+    width: 40px;
+    transition: all 0.5s;
+}
+.main h1:hover::before{
+    width: 40px;
+    transition: all 0.5s;
+}
+.main h1::before{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: teal;
+    top: 0;
+    right: 0;
+}
